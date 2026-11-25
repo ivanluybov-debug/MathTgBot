@@ -1,9 +1,10 @@
 from enum import Enum
 
+
 class Verdict(Enum):
     OK = 0
     WA = 1
-    TL = 1
+    TL = 2
 
 
 class Difficulty(Enum):
@@ -11,9 +12,8 @@ class Difficulty(Enum):
     MEDIUM = 1
     HARD = 2
 
+
 class Problem:
     problem: str
     difficulty: Difficulty
     answer: str
-
-

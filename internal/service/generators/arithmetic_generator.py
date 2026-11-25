@@ -1,8 +1,8 @@
-from random import randint, choice
+from random import choice, randint
 
-from internal.service.generators.generator import Generator
-from internal.domain.model.value_object import Difficulty
 from internal.domain.model.errors import DifficultAlreadySetError, DifficultNotSetError
+from internal.domain.model.value_object import Difficulty
+from internal.service.generators.generator import Generator
 
 
 class ArithmeticGenerator(Generator):
@@ -19,7 +19,6 @@ class ArithmeticGenerator(Generator):
 
         self.operations[difficulty] = operators
 
-
     def generate(self, difficulty: Difficulty) -> str:
         if difficulty not in self.operations:
             raise DifficultNotSetError("This difficulty operators already set")
@@ -29,7 +28,9 @@ class ArithmeticGenerator(Generator):
 
         op = choice(self.operations[difficulty])
 
-        while op == '/' and (difficulty != Difficulty.HARD and left % right != 0 or right == 0):
+        while op == "/" and (
+            difficulty != Difficulty.HARD and left % right != 0 or right == 0
+        ):
             right = randint(self.start_range, self.end_range)
 
         return f"{left} {op} {right}"

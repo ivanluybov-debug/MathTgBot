@@ -5,5 +5,6 @@ class GeneratorError(Exception):
 class DifficultAlreadySetError(GeneratorError):
     pass
 
+
 class DifficultNotSetError(GeneratorError):
     pass

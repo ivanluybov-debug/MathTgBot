@@ -1,5 +1,7 @@
 from abc import ABC, abstractmethod
+
 from internal.domain.model.value_object import Difficulty
+
 
 class Generator(ABC):
     def __init__(self, start_range: int, end_range: int):
@@ -11,4 +13,3 @@ class Generator(ABC):
     @abstractmethod
     def generate(self, difficulty: Difficulty) -> str:
         pass
-

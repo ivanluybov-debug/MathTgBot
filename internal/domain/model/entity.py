@@ -1,6 +1,7 @@
 from dataclasses import dataclass
-from internal.domain.model.value_object import Verdict
 from datetime import datetime
+
+from internal.domain.model.value_object import Verdict
 
 
 @dataclass
@@ -8,6 +9,7 @@ class User:
     tg_id: int
     name: str
     surname: str
+
 
 @dataclass
 class Attempt:
