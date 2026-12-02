@@ -2,7 +2,7 @@ from random import choice, randint
 
 from internal.domain.model.errors import DifficultAlreadySetError, DifficultNotSetError
 from internal.domain.model.value_object import Difficulty
-from internal.service.generators.generator import Generator
+from internal.domain.service.generators.generator import Generator
 
 
 class ArithmeticGenerator(Generator):

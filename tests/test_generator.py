@@ -1,6 +1,6 @@
 from internal.domain.model.errors import DifficultNotSetError
 from internal.domain.model.value_object import Difficulty
-from internal.service.generators.arithmetic_generator import ArithmeticGenerator
+from internal.domain.service.generators.arithmetic_generator import ArithmeticGenerator
 
 gen = ArithmeticGenerator(1, 10)
 try:
